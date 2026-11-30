@@ -1,0 +1,366 @@
+{
+    "account-nickname-enabled": false,
+    "account-removal-enabled": false,
+    "anr-config":
+    {
+        "enabled": true,
+        "timeout":
+        {
+            "low": 5000,
+            "avg": 5000,
+            "high": 5000
+        }
+    },
+    "appearance-multi-theme-screen-enabled": true,
+    "audio-transcription-locales":
+    [],
+    "available-complaints":
+    [
+        "FAKE",
+        "SPAM",
+        "PORNO",
+        "EXTREMISM",
+        "THREAT",
+        "OTHER"
+    ],
+    "avatars-screen-enabled": true,
+    "bad-networ-indicator-config":
+    {
+        "signalingConfig":
+        {
+            "dcReportNetworkStatEnabled": false
+        }
+    },
+    "bots-channel-adding": true,
+    "cache-msg-preprocess": true,
+    "call-incoming-ab": 2,
+    "call-permissions-interval": 259200,
+    "call-pinch-to-zoom": true,
+    "call-rate":
+    {
+        "limit": 3,
+        "sdk-limit": 2,
+        "duration": 10,
+        "delay": 86400
+    },
+    "callDontUseVpnForRtp": false,
+    "callEnableIceRenomination": false,
+    "calls-endpoint": "",
+    "calls-sdk-am-speaker-fix": true,
+    "calls-sdk-audio-dynamic-redundancy":
+    {
+        "mab": 16,
+        "dsb": 64,
+        "nl": true,
+        "df": true,
+        "dlb": true
+    },
+    "calls-sdk-enable-nohost": true,
+    "calls-sdk-incall-stat": false,
+    "calls-sdk-linear-opus-bwe": true,
+    "calls-sdk-mapping":
+    {
+        "off": true
+    },
+    "calls-sdk-remove-nonopus-audiocodecs": true,
+    "calls-use-call-end-reason-fix": true,
+    "calls-use-ws-url-validation": true,
+    "cfs": true,
+    "channels-complaint-enabled": true,
+    "channels-enabled": true,
+    "channels-search-subscribers-visible": true,
+    "chat-complaint-enabled": false,
+    "chat-gif-autoplay-enabled": true,
+    "chat-history-notif-msg-strategy": 1,
+    "chat-history-persist": false,
+    "chat-history-warm-opts": 0,
+    "chat-invite-link-permissions-enabled": true,
+    "chat-media-scrollable-caption-enabled": true,
+    "chat-video-autoplay-enabled": true,
+    "chat-video-call-button": true,
+    "chatlist-subtitle-ver": 1,
+    "chats-folder-enabled": true,
+    "chats-page-size": 50,
+    "chats-preload-period": 15,
+    "cis-enabled": true,
+    "contact-add-bottom-sheet": true,
+    "creation-2fa-config":
+    {
+        "pass_min_len": 6,
+        "pass_max_len": 64,
+        "hint_max_len": 30,
+        "enabled": true
+    },
+    "debug-profile-info": false,
+    "default-reactions-settings":
+    {
+        "isActive": true,
+        "count": 8,
+        "included": false,
+        "reactionIds":
+        []
+    },
+    "delete-msg-fys-large-chat-disabled": true,
+    "devnull":
+    {
+        "opcode": true,
+        "upload_hang": true
+    },
+    "disconnect-timeout": 30000,
+    "double-tap-reaction": "👍",
+    "double-tap-reaction-enabled": true,
+    "drafts-sync-enabled": false,
+    "edit-chat-type-screen-enabled": false,
+    "edit-timeout": 604800,
+    "enable-filters-for-folders": true,
+    "enable-unknown-contact-bottom-sheet": 2,
+    "fake-chats": true,
+    "family-protection-botid": 67804175,
+    "february-23-26-theme": true,
+    "file-preview": true,
+    "file-upload-enabled": true,
+    "file-upload-max-size": 4294967296,
+    "file-upload-unsupported-types":
+    [
+        "exe"
+    ],
+    "force-play-embed": true,
+    "gc-from-p2p": true,
+    "gce": false,
+    "group-call-part-limit": 100,
+    "grse": false,
+    "gsse": true,
+    "hide-incoming-call-notif": true,
+    "host-reachability": true,
+    "image-height": 1920,
+    "image-quality": 0.800000011920929,
+    "image-size": 40000000,
+    "image-width": 1920,
+    "in-app-review-triggers": 255,
+    "informer-enabled": true,
+    "inline-ev-player": true,
+    "invalidate-db-msg-exception": true,
+    "invite-friends-sheet-frequency":
+    [
+        2,
+        7
+    ],
+    "invite-link": "",
+    "invite-long": "",
+    "invite-short": "",
+    "join-requests": true,
+    "js-download-delegate": false,
+    "keep-connection": 2,
+    "lebedev-theme-enabled": true,
+    "lgce": true,
+    "markdown-enabled": true,
+    "markdown-menu": 0,
+    "max-audio-length": 3600,
+    "max-description-length": 400,
+    "max-favorite-chats": 5,
+    "max-favorite-sticker-sets": 100,
+    "max-favorite-stickers": 100,
+    "max-msg-length": 4000,
+    "max-participants": 20000,
+    "max-readmarks": 100,
+    "max-theme-length": 200,
+    "max-video-duration-download": 1200,
+    "max-video-message-length": 60,
+    "media-order": 1,
+    "media-playlist-enabled": true,
+    "media-transform":
+    {
+        "enabled": true,
+        "hdr_enabled": false,
+        "hevc_enabled": true,
+        "max_enc_frames":
+        {
+            "low": 1,
+            "avg": 1,
+            "high": 2
+        }
+    },
+    "media-viewer-rotation-enabled": true,
+    "media-viewer-video-collage-enabled": true,
+    "mentions-enabled": true,
+    "mentions_entity_names_limit": 3,
+    "migrate-unsafe-warn": true,
+    "min-image-side-size": 64,
+    "miui-menu-enabled": true,
+    "money-transfer-botid": 1134691,
+    "moscow-theme-enabled": true,
+    "msg-get-reactions-page-size": 40,
+    "music-files-enabled": false,
+    "mytracker-enabled": true,
+    "net-client-dns-enabled": true,
+    "net-session-suppress-bad-disconnected-state": true,
+    "net-stat-config":
+    [
+        64,
+        48,
+        128,
+        135
+    ],
+    "new-admin-permissions": true,
+    "new-logout-logic": false,
+    "new-media-upload-ui": true,
+    "new-media-viewer-enabled": true,
+    "new-settings-storage-screen-enabled": false,
+    "new-width-text-bubbles-mob": true,
+    "new-year-theme-2026": false,
+    "nick-max-length": 60,
+    "nick-min-length": 7,
+    "official-org": true,
+    "one-video-failover": true,
+    "one-video-player": true,
+    "one-video-uploader": true,
+    "one-video-uploader-audio": true,
+    "one-video-uploader-progress-fix": true,
+    "perf-events":
+    {
+        "startup_report": 2,
+        "web_app": 2
+    },
+    "player-load-control":
+    {
+        "mp_autoplay_enabled": false,
+        "time_over_size": false,
+        "buffer_after_rebuffer_ms": 3000,
+        "buffer_ms": 500,
+        "max_buffer_ms": 13000,
+        "min_buffer_ms": 5000,
+        "use_min_size_lc": true,
+        "min_size_lc_fmt_mis_sf": 4
+    },
+    "progress-diff-for-notify": 1,
+    "push-delivery": true,
+    "qr-auth-enabled": true,
+    "quotes-enabled": true,
+    "react-errors":
+    [
+        "error.comment.chat.access",
+        "error.comment.invalid",
+        "error.message.invalid",
+        "error.message.chat.access",
+        "error.message.like.unknown.like",
+        "error.message.like.unknown.reaction",
+        "error.too-many-unlikes-dialog",
+        "error.too-many-unlikes-chat",
+        "error.too-many-likes",
+        "error.reactions.not.allowed"
+    ],
+    "react-permission": 2,
+    "reactions-enabled": true,
+    "reactions-max": 8,
+    "reactions-menu":
+    [
+        "👍",
+        "❤️",
+        "🤣",
+        "🔥",
+        "😭",
+        "💯",
+        "💩",
+        "😡"
+    ],
+    "reactions-settings-enabled": true,
+    "reconnect-call-ringtone": true,
+    "ringtone-am-mode": true,
+    "saved-messages-aliases":
+    [
+        "избранное",
+        "saved",
+        "favourite",
+        "favorite",
+        "личное",
+        "моё",
+        "мои",
+        "мой",
+        "моя",
+        "любимое",
+        "сохраненные",
+        "сохраненное",
+        "заметки",
+        "закладки"
+    ],
+    "scheduled-messages-enabled": true,
+    "scheduled-posts-enabled": true,
+    "search-webapps-showcase":
+    {
+        "items":
+        []
+    },
+    "send-location-enabled": true,
+    "send-logs-interval-sec": 9000,
+    "server-side-complains-enabled": true,
+    "set-audio-device": false,
+    "set-unread-timeout": 31536000,
+    "settings-entry-banners":
+    [],
+    "show-reactions-on-multiselect": true,
+    "show-warning-links": true,
+    "speedy-upload": true,
+    "speedy-voice-messages": true,
+    "sse": true,
+    "stat-session-background-threshold": 60000,
+    "sticker-suggestion":
+    [
+        "RECENT",
+        "NEW",
+        "TOP"
+    ],
+    "stickers-controller-suspend": true,
+    "stickers-db-batch": true,
+    "streamable-mp4": true,
+    "stub": "stub2",
+    "suspend-video-converter": true,
+    "system-default-ringtone-opt": true,
+    "transfer-botid": 1134691,
+    "typing-enabled-FILE": true,
+    "unique-favorites": true,
+    "unsafe-files-alert": true,
+    "upload-reusability": true,
+    "upload-rx-no-blocking": true,
+    "user-debug-report": 2340932,
+    "video-msg-channels-enabled": true,
+    "video-msg-config":
+    {
+        "duration": 60,
+        "quality": 480,
+        "min_frame_rate": 30,
+        "max_frame_rate": 30
+    },
+    "video-msg-enabled": true,
+    "video-transcoding-class":
+    [
+        2,
+        3
+    ],
+    "views-count-enabled": true,
+    "watchdog-config":
+    {
+        "enabled": true,
+        "stuck": 10,
+        "hang": 60
+    },
+    "webapp-exc":
+    [],
+    "webapp-push-open": true,
+    "webview-cache-enabled": false,
+    "welcome-sticker-ids":
+    [],
+    "white-list-links":
+    [],
+    "wm-analytics-enabled": true,
+    "wm-workers-limit": 80,
+    "wud": false,
+    "y-map":
+    {
+        "tile": "34c7fd82-723d-4b23-8abb-33376729a893",
+        "geocoder": "34c7fd82-723d-4b23-8abb-33376729a893",
+        "static": "34c7fd82-723d-4b23-8abb-33376729a893",
+        "logoLight": "https://st.max.ru/icons/ya_maps_logo_light.webp",
+        "logoDark": "https://st.max.ru/icons/ya_maps_logo_dark.webp"
+    },
+    "has-phone": true
+}

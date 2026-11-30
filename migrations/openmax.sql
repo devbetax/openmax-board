@@ -1,0 +1,7 @@
+DROP DATABASE openmax;
+DROP USER openmax;
+CREATE USER openmax WITH ENCRYPTED PASSWORD 'openmax';
+CREATE DATABASE openmax WITH OWNER openmax;
+
+
+
